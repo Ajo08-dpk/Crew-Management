@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crew Management One Piece</title>
+<link rel="stylesheet" href="../src/css/style.css">
+<script type="module" src="../src/js/app.js" defer></script>
+</head>
+<body>
+<header>
+  <img src="./images/logo.png" alt="Logo" class="logo">
+  <h1>⚓ Crew Management One Piece ⚓</h1>
+</header>
+
+<main id="app">
+  <section id="dashboard">
+    <h2>Strawhat Crew Dashboard</h2>
+    <button id="addCrewBtn">+ Add New Crew</button>
+    <div id="crew-list"></div>
+
+    <div id="crew-profile" class="hidden">
+      <h3 id="crew-name"></h3>
+      <iframe id="spline-frame" src="" frameborder="0"></iframe>
+      <button id="editCrewBtn">Edit</button>
+      <button id="deleteCrewBtn">Delete</button>
+      <button id="backBtn">Back to List</button>
+    </div>
+  </section>
+</main>
+</body>
+</html>
